@@ -1723,7 +1723,7 @@ bindRail();
    另送 ua（排除自動化流量用）與 ref（來源管道標記，連結自己帶 ?ref= 或 utm_source） */
 (function(){
   try{
-    var API = "https://script.google.com/macros/s/AKfycbz6-2txbuJk2l3xJCWM7KoemrFPM-rpZuxvcd2A8Jk126LTu5qhBZgup7dicVsA3649/exec", SLUG = "quanzhi";
+    var API = "https://ecard-ops-api.pages.dev", SLUG = "quanzhi";
     if(!API || !SLUG) return;
     /* 匿名裝置碼：只存在瀏覽器本機（localStorage），用來算「不重複人數」；不含任何個資 */
     var DID = '';
@@ -1786,7 +1786,7 @@ bindRail();
    由 rebuild_page.py 產生，勿手改 */
 (function(){
   try{
-    var API = "https://script.google.com/macros/s/AKfycbz6-2txbuJk2l3xJCWM7KoemrFPM-rpZuxvcd2A8Jk126LTu5qhBZgup7dicVsA3649/exec", SLUG = "quanzhi";
+    var API = "https://ecard-ops-api.pages.dev", SLUG = "quanzhi";
     if(!API || !SLUG) return;
     /* 匿名裝置碼：與瀏覽數追蹤共用同一個 cardDid（沒有就建立），
        這樣同一台裝置不會被算成兩個人 */
